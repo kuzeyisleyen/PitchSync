@@ -41,3 +41,6 @@ Projenin yerel bilgisayarınızda çalıştırılabilmesi için aşağıdaki ad�
    ```bash
    git clone [https://github.com/kullanici-adiniz/PitchSync.git](https://github.com/kuzeyisleyen/PitchSync.git)
    cd PitchSync
+2. Uygulamayı Başlatın
+
+python main.py
